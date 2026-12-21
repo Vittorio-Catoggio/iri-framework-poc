@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 616" width="1000" height="616" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-labelledby="titolo descrizione">
+<title id="titolo">Schema del framework IRI completo</title>
+<desc id="descrizione">L'agente propone un'azione con le evidenze. La regola IRI, applicata fuori dal modello, combina impatto, classe, reversibilità e incertezza con il tetto di autonomia e assegna la modalità. L'analista approva o riceve la notifica, l'azione viene eseguita e registrata, i KPI aggiornano il tetto e il responsabile del SOC fissa soglie e tetti.</desc>
+<defs>
+<marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#59636e"/></marker>
+<marker id="coda" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#59636e"/></marker>
+</defs>
+<rect x="8" y="8" width="158" height="126" rx="6" fill="#ddf4ff" fill-opacity="1.0" stroke="#54aeff" stroke-opacity="0.4" stroke-width="1"/>
+<text x="87.0" y="47.9" text-anchor="middle" font-size="15" font-weight="600" fill="#0969da">Impatto</text>
+<text x="87.0" y="66.5" text-anchor="middle" font-size="14" fill="#1f2328">inventario</text>
+<text x="87.0" y="85.5" text-anchor="middle" font-size="14" fill="#1f2328">degli asset</text>
+<text x="87.0" y="104.5" text-anchor="middle" font-size="14" fill="#1f2328">e dei privilegi</text>
+<rect x="178" y="8" width="174" height="126" rx="6" fill="#ddf4ff" fill-opacity="1.0" stroke="#54aeff" stroke-opacity="0.4" stroke-width="1"/>
+<text x="265.0" y="47.9" text-anchor="middle" font-size="15" font-weight="600" fill="#0969da">Classe e</text>
+<text x="265.0" y="66.9" text-anchor="middle" font-size="15" font-weight="600" fill="#0969da">reversibilità</text>
+<text x="265.0" y="85.5" text-anchor="middle" font-size="14" fill="#1f2328">catalogo delle azioni</text>
+<text x="265.0" y="104.5" text-anchor="middle" font-size="14" fill="#1f2328">con l'annullamento</text>
+<rect x="364" y="8" width="184" height="126" rx="6" fill="#ddf4ff" fill-opacity="1.0" stroke="#54aeff" stroke-opacity="0.4" stroke-width="1"/>
+<text x="456.0" y="38.4" text-anchor="middle" font-size="15" font-weight="600" fill="#0969da">Incertezza</text>
+<text x="456.0" y="57.0" text-anchor="middle" font-size="14" fill="#1f2328">gruppi indipendenti,</text>
+<text x="456.0" y="76.0" text-anchor="middle" font-size="14" fill="#1f2328">verifica separata,</text>
+<text x="456.0" y="95.0" text-anchor="middle" font-size="14" fill="#1f2328">l'attaccante può</text>
+<text x="456.0" y="114.0" text-anchor="middle" font-size="14" fill="#1f2328">solo contraddire</text>
+<rect x="566" y="8" width="426" height="126" rx="6" fill="#fbefff" fill-opacity="1.0" stroke="#c297ff" stroke-opacity="0.4" stroke-width="1"/>
+<text x="779.0" y="38.4" text-anchor="middle" font-size="15" font-weight="600" fill="#8250df">Analista</text>
+<text x="779.0" y="57.0" text-anchor="middle" font-size="14" fill="#1f2328">approvazione nominativa (human-in-the-loop)</text>
+<text x="779.0" y="76.0" text-anchor="middle" font-size="14" fill="#1f2328">o notifica (human-on-the-loop),</text>
+<text x="779.0" y="95.0" text-anchor="middle" font-size="14" fill="#1f2328">evidenze prima del verdetto</text>
+<text x="779.0" y="114.0" text-anchor="middle" font-size="14" fill="#1f2328">se l'incertezza è alta</text>
+<rect x="8" y="194" width="198" height="146" rx="6" fill="#dafbe1" fill-opacity="1.0" stroke="#4ac26b" stroke-opacity="0.4" stroke-width="1"/>
+<text x="107.0" y="253.4" text-anchor="middle" font-size="15" font-weight="600" fill="#1a7f37">Agente (LLM)</text>
+<text x="107.0" y="272.0" text-anchor="middle" font-size="14" fill="#1f2328">propone l'azione</text>
+<text x="107.0" y="291.0" text-anchor="middle" font-size="14" fill="#1f2328">con le evidenze</text>
+<rect x="250" y="194" width="256" height="146" rx="6" fill="#ddf4ff" fill-opacity="1.0" stroke="#0969da" stroke-width="2"/>
+<text x="378.0" y="243.9" text-anchor="middle" font-size="15" font-weight="600" fill="#0969da">Regola IRI</text>
+<text x="378.0" y="262.5" text-anchor="middle" font-size="14" fill="#1f2328">applicata fuori dal modello,</text>
+<text x="378.0" y="281.5" text-anchor="middle" font-size="14" fill="#1f2328">la più prudente</text>
+<text x="378.0" y="300.5" text-anchor="middle" font-size="14" fill="#1f2328">tra regola e tetto</text>
+<rect x="550" y="194" width="228" height="146" rx="6" fill="#dafbe1" fill-opacity="1.0" stroke="#4ac26b" stroke-opacity="0.4" stroke-width="1"/>
+<text x="664.0" y="234.4" text-anchor="middle" font-size="15" font-weight="600" fill="#1a7f37">Modalità</text>
+<text x="664.0" y="253.0" text-anchor="middle" font-size="14" fill="#1f2328">esecuzione autonoma</text>
+<text x="664.0" y="272.0" text-anchor="middle" font-size="14" fill="#1f2328">esecuzione con notifica</text>
+<text x="664.0" y="291.0" text-anchor="middle" font-size="14" fill="#1f2328">approvazione preventiva</text>
+<text x="664.0" y="310.0" text-anchor="middle" font-size="14" fill="#1f2328">sola raccomandazione</text>
+<rect x="822" y="194" width="170" height="146" rx="6" fill="#dafbe1" fill-opacity="1.0" stroke="#4ac26b" stroke-opacity="0.4" stroke-width="1"/>
+<text x="907.0" y="234.4" text-anchor="middle" font-size="15" font-weight="600" fill="#1a7f37">Esecuzione</text>
+<text x="907.0" y="253.0" text-anchor="middle" font-size="14" fill="#1f2328">sui sistemi e</text>
+<text x="907.0" y="272.0" text-anchor="middle" font-size="14" fill="#1f2328">sugli strumenti,</text>
+<text x="907.0" y="291.0" text-anchor="middle" font-size="14" fill="#1f2328">identità propria</text>
+<text x="907.0" y="310.0" text-anchor="middle" font-size="14" fill="#1f2328">a privilegi minimi</text>
+<rect x="8" y="400" width="198" height="146" rx="6" fill="#fbefff" fill-opacity="1.0" stroke="#c297ff" stroke-opacity="0.4" stroke-width="1"/>
+<text x="107.0" y="440.4" text-anchor="middle" font-size="15" font-weight="600" fill="#8250df">Responsabile</text>
+<text x="107.0" y="459.4" text-anchor="middle" font-size="15" font-weight="600" fill="#8250df">del SOC</text>
+<text x="107.0" y="478.0" text-anchor="middle" font-size="14" fill="#1f2328">(human-in-command),</text>
+<text x="107.0" y="497.0" text-anchor="middle" font-size="14" fill="#1f2328">soglie e tetti,</text>
+<text x="107.0" y="516.0" text-anchor="middle" font-size="14" fill="#1f2328">sospensione</text>
+<rect x="250" y="400" width="256" height="146" rx="6" fill="#fff8c5" fill-opacity="1.0" stroke="#d4a72c" stroke-opacity="0.4" stroke-width="1"/>
+<text x="378.0" y="430.9" text-anchor="middle" font-size="15" font-weight="600" fill="#9a6700">Tetto di autonomia</text>
+<text x="378.0" y="449.5" text-anchor="middle" font-size="14" fill="#1f2328">per tipo di azione,</text>
+<text x="378.0" y="468.5" text-anchor="middle" font-size="14" fill="#1f2328">sale con i KPI, torna</text>
+<text x="378.0" y="487.5" text-anchor="middle" font-size="14" fill="#1f2328">all'approvazione dopo errori</text>
+<text x="378.0" y="506.5" text-anchor="middle" font-size="14" fill="#1f2328">gravi, aggiornamenti</text>
+<text x="378.0" y="525.5" text-anchor="middle" font-size="14" fill="#1f2328">o cambiamenti</text>
+<rect x="550" y="400" width="228" height="146" rx="6" fill="#fff8c5" fill-opacity="1.0" stroke="#d4a72c" stroke-opacity="0.4" stroke-width="1"/>
+<text x="664.0" y="440.4" text-anchor="middle" font-size="15" font-weight="600" fill="#9a6700">KPI</text>
+<text x="664.0" y="459.0" text-anchor="middle" font-size="14" fill="#1f2328">riesame a campione</text>
+<text x="664.0" y="478.0" text-anchor="middle" font-size="14" fill="#1f2328">degli alert chiusi,</text>
+<text x="664.0" y="497.0" text-anchor="middle" font-size="14" fill="#1f2328">verifica dell'incertezza,</text>
+<text x="664.0" y="516.0" text-anchor="middle" font-size="14" fill="#1f2328">esercizio degli analisti</text>
+<rect x="822" y="400" width="170" height="146" rx="6" fill="#fff8c5" fill-opacity="1.0" stroke="#d4a72c" stroke-opacity="0.4" stroke-width="1"/>
+<text x="907.0" y="449.9" text-anchor="middle" font-size="15" font-weight="600" fill="#9a6700">Registro</text>
+<text x="907.0" y="468.5" text-anchor="middle" font-size="14" fill="#1f2328">verdetti, evidenze,</text>
+<text x="907.0" y="487.5" text-anchor="middle" font-size="14" fill="#1f2328">approvazioni</text>
+<text x="907.0" y="506.5" text-anchor="middle" font-size="14" fill="#1f2328">e correzioni</text>
+<line x1="209.0" y1="267.0" x2="247.0" y2="267.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="509.0" y1="267.0" x2="547.0" y2="267.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="781.0" y1="267.0" x2="819.0" y2="267.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="87.0" y1="137.0" x2="292.0" y2="191.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="265.0" y1="137.0" x2="362.0" y2="191.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="456.0" y1="137.0" x2="456.0" y2="191.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="664.0" y1="137.0" x2="664.0" y2="191.0" stroke="#59636e" stroke-width="1.6" marker-start="url(#coda)" marker-end="url(#punta)"/>
+<line x1="907.0" y1="343.0" x2="907.0" y2="397.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="819.0" y1="473.0" x2="781.0" y2="473.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="547.0" y1="473.0" x2="509.0" y2="473.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="209.0" y1="473.0" x2="247.0" y2="473.0" stroke="#59636e" stroke-width="1.6" marker-end="url(#punta)"/>
+<line x1="378.0" y1="397.0" x2="378.0" y2="343.0" stroke="#59636e" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#punta)"/>
+<text x="366.0" y="375.0" text-anchor="end" font-size="13" font-style="italic" fill="#59636e">limita la modalità</text>
+<rect x="179.6" y="586.0" width="14" height="14" rx="3" fill="#ddf4ff" fill-opacity="1.0" stroke="#0969da" stroke-width="1.2"/>
+<text x="201.6" y="597.5" font-size="13" fill="#59636e">Regola e variabili</text>
+<rect x="341.9" y="586.0" width="14" height="14" rx="3" fill="#dafbe1" fill-opacity="1.0" stroke="#1a7f37" stroke-width="1.2"/>
+<text x="363.9" y="597.5" font-size="13" fill="#59636e">Flusso dell'azione</text>
+<rect x="506.7" y="586.0" width="14" height="14" rx="3" fill="#fbefff" fill-opacity="1.0" stroke="#8250df" stroke-width="1.2"/>
+<text x="528.7" y="597.5" font-size="13" fill="#59636e">Supervisione umana</text>
+<rect x="690.1" y="586.0" width="14" height="14" rx="3" fill="#fff8c5" fill-opacity="1.0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="712.1" y="597.5" font-size="13" fill="#59636e">Ciclo di controllo</text>
+</svg>

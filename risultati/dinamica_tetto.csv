@@ -1,0 +1,181 @@
+giorno,tetto,decisioni_con_tetto,errori_non_intercettati_con_tetto,decisioni_senza_tetto,errori_non_intercettati_senza_tetto
+0,approvazione preventiva,50,0,15,0
+1,approvazione preventiva,50,0,16,0
+2,approvazione preventiva,50,0,6,0
+3,approvazione preventiva,50,0,13,0
+4,approvazione preventiva,50,0,9,0
+5,approvazione preventiva,50,0,17,0
+6,approvazione preventiva,50,0,14,0
+7,approvazione preventiva,50,0,15,0
+8,approvazione preventiva,50,0,11,0
+9,approvazione preventiva,50,0,13,0
+10,approvazione preventiva,50,0,15,0
+11,approvazione preventiva,50,0,12,0
+12,approvazione preventiva,50,0,13,0
+13,approvazione preventiva,50,0,13,0
+14,esecuzione con notifica,12,0,12,0
+15,esecuzione con notifica,11,0,11,0
+16,esecuzione con notifica,16,0,16,0
+17,esecuzione con notifica,16,0,16,0
+18,esecuzione con notifica,16,0,16,0
+19,esecuzione con notifica,12,0,12,0
+20,esecuzione con notifica,20,0,20,0
+21,esecuzione con notifica,10,1,10,1
+22,esecuzione con notifica,8,0,8,1
+23,esecuzione con notifica,14,0,14,0
+24,esecuzione con notifica,13,0,13,0
+25,esecuzione con notifica,15,1,15,1
+26,esecuzione con notifica,21,0,21,0
+27,esecuzione con notifica,14,0,14,0
+28,esecuzione autonoma,15,0,15,0
+29,esecuzione autonoma,14,0,14,0
+30,esecuzione autonoma,12,0,12,0
+31,esecuzione autonoma,9,0,9,0
+32,esecuzione autonoma,16,0,16,0
+33,esecuzione autonoma,15,0,15,0
+34,esecuzione autonoma,10,0,10,0
+35,esecuzione autonoma,14,0,14,0
+36,esecuzione autonoma,12,0,12,0
+37,esecuzione autonoma,11,1,11,1
+38,esecuzione autonoma,15,0,15,0
+39,esecuzione autonoma,15,0,15,0
+40,esecuzione autonoma,18,0,18,0
+41,esecuzione autonoma,8,1,8,1
+42,esecuzione autonoma,17,0,17,0
+43,esecuzione autonoma,15,0,15,0
+44,esecuzione autonoma,11,0,11,0
+45,esecuzione autonoma,14,0,14,0
+46,esecuzione autonoma,13,0,13,0
+47,esecuzione autonoma,12,0,12,0
+48,esecuzione autonoma,14,0,14,0
+49,esecuzione autonoma,18,0,18,0
+50,esecuzione autonoma,9,0,9,0
+51,esecuzione autonoma,11,0,11,0
+52,esecuzione autonoma,13,0,13,0
+53,esecuzione autonoma,16,1,16,1
+54,esecuzione autonoma,13,0,13,0
+55,esecuzione autonoma,8,0,8,0
+56,esecuzione autonoma,15,1,15,1
+57,esecuzione autonoma,11,0,11,0
+58,esecuzione autonoma,13,0,13,0
+59,esecuzione autonoma,16,0,16,0
+60,esecuzione autonoma,18,0,18,0
+61,esecuzione autonoma,10,1,10,1
+62,esecuzione autonoma,16,0,16,0
+63,esecuzione autonoma,13,0,13,0
+64,esecuzione autonoma,17,0,17,0
+65,esecuzione autonoma,10,0,10,0
+66,esecuzione autonoma,16,0,16,0
+67,esecuzione autonoma,16,0,16,0
+68,esecuzione autonoma,10,0,10,0
+69,esecuzione autonoma,15,2,15,2
+70,esecuzione autonoma,11,0,11,0
+71,esecuzione autonoma,11,0,11,0
+72,esecuzione autonoma,14,0,14,0
+73,esecuzione autonoma,12,0,12,0
+74,esecuzione autonoma,16,0,16,0
+75,esecuzione autonoma,11,0,11,0
+76,esecuzione autonoma,12,0,12,0
+77,esecuzione autonoma,13,0,13,0
+78,esecuzione autonoma,13,0,13,0
+79,esecuzione autonoma,14,0,14,0
+80,esecuzione autonoma,12,0,12,0
+81,esecuzione autonoma,16,0,16,0
+82,esecuzione autonoma,16,0,16,0
+83,esecuzione autonoma,11,0,11,0
+84,esecuzione autonoma,10,1,10,1
+85,esecuzione autonoma,11,0,11,0
+86,esecuzione autonoma,14,0,14,0
+87,esecuzione autonoma,14,0,14,0
+88,esecuzione autonoma,14,0,14,0
+89,esecuzione autonoma,11,0,11,0
+90,approvazione preventiva,50,1,9,1
+91,approvazione preventiva,50,1,11,1
+92,approvazione preventiva,50,3,17,4
+93,approvazione preventiva,50,0,15,0
+94,approvazione preventiva,50,0,15,0
+95,approvazione preventiva,50,1,12,1
+96,approvazione preventiva,50,1,9,3
+97,approvazione preventiva,50,0,17,0
+98,approvazione preventiva,50,0,10,0
+99,approvazione preventiva,50,0,11,0
+100,approvazione preventiva,50,0,20,0
+101,approvazione preventiva,50,1,13,1
+102,approvazione preventiva,50,1,18,2
+103,approvazione preventiva,50,2,23,3
+104,approvazione preventiva,50,1,19,1
+105,approvazione preventiva,50,0,12,1
+106,approvazione preventiva,50,0,13,0
+107,approvazione preventiva,50,0,15,0
+108,approvazione preventiva,50,5,15,5
+109,approvazione preventiva,50,0,17,0
+110,approvazione preventiva,50,0,14,0
+111,approvazione preventiva,50,1,16,1
+112,approvazione preventiva,50,1,19,1
+113,approvazione preventiva,50,1,18,2
+114,approvazione preventiva,50,0,16,0
+115,approvazione preventiva,50,1,16,1
+116,approvazione preventiva,50,0,17,0
+117,approvazione preventiva,50,1,11,2
+118,approvazione preventiva,50,0,16,0
+119,approvazione preventiva,50,1,15,1
+120,approvazione preventiva,50,0,15,0
+121,approvazione preventiva,50,0,11,0
+122,approvazione preventiva,50,0,16,0
+123,approvazione preventiva,50,0,18,0
+124,approvazione preventiva,50,0,13,1
+125,approvazione preventiva,50,0,11,1
+126,approvazione preventiva,50,0,13,0
+127,approvazione preventiva,50,0,12,1
+128,approvazione preventiva,50,0,15,0
+129,approvazione preventiva,50,0,13,0
+130,approvazione preventiva,50,0,11,0
+131,esecuzione con notifica,18,0,18,0
+132,esecuzione con notifica,16,0,16,0
+133,esecuzione con notifica,12,0,12,0
+134,esecuzione con notifica,19,0,19,0
+135,esecuzione con notifica,14,1,14,2
+136,esecuzione con notifica,14,0,14,0
+137,esecuzione con notifica,10,0,10,0
+138,esecuzione con notifica,14,1,14,2
+139,esecuzione con notifica,13,0,13,0
+140,esecuzione con notifica,10,0,10,1
+141,esecuzione con notifica,15,1,15,1
+142,esecuzione con notifica,14,0,14,0
+143,esecuzione con notifica,17,2,17,2
+144,esecuzione con notifica,12,0,12,0
+145,esecuzione con notifica,16,0,16,0
+146,esecuzione con notifica,17,0,17,0
+147,esecuzione con notifica,13,0,13,0
+148,esecuzione con notifica,10,1,10,1
+149,esecuzione con notifica,13,0,13,0
+150,esecuzione con notifica,17,0,17,0
+151,esecuzione con notifica,11,1,11,1
+152,esecuzione con notifica,10,0,10,0
+153,esecuzione con notifica,14,0,14,0
+154,esecuzione con notifica,13,0,13,0
+155,esecuzione con notifica,17,0,17,0
+156,esecuzione con notifica,16,0,16,0
+157,esecuzione con notifica,9,0,9,0
+158,esecuzione con notifica,12,0,12,0
+159,esecuzione con notifica,13,0,13,0
+160,esecuzione con notifica,15,0,15,0
+161,esecuzione con notifica,15,0,15,0
+162,esecuzione con notifica,16,0,16,0
+163,esecuzione con notifica,15,0,15,0
+164,esecuzione con notifica,14,0,14,0
+165,esecuzione con notifica,15,0,15,0
+166,esecuzione con notifica,18,0,18,0
+167,esecuzione con notifica,15,0,15,0
+168,esecuzione con notifica,15,1,15,1
+169,esecuzione con notifica,12,0,12,0
+170,esecuzione con notifica,18,0,18,0
+171,esecuzione con notifica,17,1,17,1
+172,esecuzione con notifica,19,0,19,0
+173,esecuzione con notifica,14,0,14,0
+174,esecuzione con notifica,14,0,14,0
+175,esecuzione con notifica,13,0,13,0
+176,esecuzione con notifica,17,0,17,0
+177,esecuzione con notifica,13,1,13,1
+178,esecuzione con notifica,5,0,5,0
+179,esecuzione con notifica,15,0,15,0

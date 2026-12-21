@@ -1,0 +1,6 @@
+__pycache__/
+mutants/
+.coverage*
+.hypothesis/
+htmlcov/
+.pytest_cache/
