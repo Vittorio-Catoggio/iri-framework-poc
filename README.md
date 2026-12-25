@@ -9,6 +9,12 @@ Proof of Concept del framework IRI (impatto, reversibilità, incertezza), che as
 
 *Il framework IRI completo.*
 
+## Video
+
+Come funziona il codice, in poco più di tre minuti. Il video non ha audio.
+
+https://github.com/user-attachments/assets/1fa94f2e-f4ea-4adf-b850-e30c3c45d57f
+
 ## Contenuto
 
 | File | Che cosa fa |
